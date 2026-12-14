@@ -1,28 +1,26 @@
 <div align="center">
   <img src="assets/app-icon.svg" width="96" alt="uplans.one">
   <h1>uplans.one</h1>
-  <h2>Weniger Aufwand. Mehr Konformität.</h2>
-  <p>Technische Standards, bestehende Kennzeichnungen und Dokumentation für die Schweizer Nationalstrassen.</p>
+  <h2>Engineering Intelligence für kritische Infrastruktur.</h2>
+  <p>Von technischen Standards zu verlässlichen Informationen im Betrieb.</p>
+  <p><strong>Weniger Aufwand. Mehr Konformität.</strong></p>
 </div>
 
-## Normen entwickeln sich. Daten bleiben.
+## Normative Intelligenz
 
-uplans.one verbindet AKS-CH-Kennzeichnungen mit technischer Dokumentation für die Betriebs- und Sicherheitsausrüstungen der Schweizer Nationalstrassen.
+Technische Standards, Ausgabestände und normative Abhängigkeiten sollen strukturiert aufbereitet und anwendungsbezogen nutzbar gemacht werden.
 
 ## Assistierte Autonomie
 
-- Bestehende Kennzeichnungen erkennen und qualifizieren.
-- Technische Dokumente erkennen und zuordnen.
-- Aktuelle Dokumente im Feld verfügbar machen.
-- Routinearbeit automatisieren und Fachentscheidungen nachvollziehbar halten.
+Bestehende Anlagen, Kennzeichnungen und technische Dokumentation erkennen, qualifizieren, prüfen und zuordnen. Fachkompetenz dort einsetzen, wo sie zählt.
 
-## Fachkompetenz dort, wo sie zählt.
+## Scan. Find. Review.
 
-Fachpersonen definieren die Grenzen der Automatisierung, beurteilen Ausnahmen und geben relevante Entscheidungen frei.
+Der erste Anwendungskontext umfasst AKS-CH und die Betriebs- und Sicherheitsausrüstungen der Schweizer Nationalstrassen. Die Anwendung wird im Demo-Betrieb validiert.
 
-## Von statischen Normen zu aktiver Konformität.
+## Ein Master. Erweiterbar nach Bedarf.
 
-Unser Ziel ist ein versionierter Konformitätsdienst, der Änderungen technischer Standards erkennt und kontrollierte Anpassungen vorbereitet.
+Das Zielbild verbindet eine gemeinsame Applikation, kontrollierte Erweiterungen und versioniertes Normenwissen über den Lebenszyklus technischer Infrastruktur.
 
 ---
 
