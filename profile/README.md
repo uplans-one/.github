@@ -6,22 +6,20 @@
   <p><strong>Weniger Aufwand. Mehr Konformität.</strong></p>
 </div>
 
-## Normative Intelligenz
+## Engineering Intelligence
 
-Technische Standards, Ausgabestände und normative Abhängigkeiten sollen strukturiert aufbereitet und anwendungsbezogen nutzbar gemacht werden.
+uplans.one verbindet technische Standards, strukturiertes Wissen und Engineering-Anwendungen. Quellenbezug, Ausgabestand und Grenzen der Prüfung bleiben nachvollziehbar.
 
-## Assistierte Autonomie
+- **Intelligence production:** technische Informationen strukturieren, qualifizieren und kontrolliert bereitstellen.
+- **Intelligence consumption:** ausgewählte Informationen abrufen und formalisierte Regeln auswerten; die fachliche Verantwortung bleibt beim Menschen.
+- **Integration:** Engineering-Anwendungen, Austauschformate und Agenten über Model Context Protocol (MCP) verbinden.
 
-Bestehende Anlagen, Kennzeichnungen und technische Dokumentation erkennen, qualifizieren, prüfen und zuordnen. Fachkompetenz dort einsetzen, wo sie zählt.
+Die Lösung wird privat validiert. Keine öffentliche MCP-Verfügbarkeit, keine vollständige Normenkonformitätsprüfung und kein Ersatz für die Originalnorm oder fachliche Beurteilung.
 
-## Scan. Find. Review.
+[Technologie](https://uplans.one/technologie/) · [Integration](https://uplans.one/integration/) · [Wissen](https://uplans.one/wissen/)
 
-Der erste Anwendungskontext umfasst AKS-CH und die Betriebs- und Sicherheitsausrüstungen der Schweizer Nationalstrassen. Die Anwendung wird im Demo-Betrieb validiert.
+## English
 
-## Ein Master. Erweiterbar nach Bedarf.
+Engineering Intelligence for critical infrastructure. Edition-specific, source-linked technical knowledge for people, engineering applications and agents. Private validation; individual rule evaluation is not a compliance assessment.
 
-Das Zielbild verbindet eine gemeinsame Applikation, kontrollierte Erweiterungen und versioniertes Normenwissen über den Lebenszyklus technischer Infrastruktur.
-
----
-
-[uplans.one](https://uplans.one) · [info@uplans.one](mailto:info@uplans.one)
+[Learn more](https://uplans.one/en/) · [Contact](mailto:info@uplans.one)
